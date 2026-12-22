@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>ลงทะเบียนงานครบรอบ 25 ปี BME</title>
+<meta name="claude:search" content="หน้าลงทะเบียนงานครบรอบ 25 ปี BME กรอกชื่อ รุ่น และสายรหัส เลือกจำนวนรูปและพื้นหลัง รับรหัสไปถ่ายรูปที่บูธ แล้วบันทึกรูป BME 25th anniversary registration and photo booth.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<p class="demo" id="demo" hidden>โหมดทดลอง ข้อมูลอยู่ในเบราว์เซอร์นี้เท่านั้น ยังไม่ส่งเข้าระบบกลาง <a href="booth.html">เปิดหน้าบูธ</a> <a href="admin.html">เปิดหน้าผู้ดูแล</a></p>
+<div class="guest">
+<header class="hero">
+  <div class="badge"><svg class="rays" viewBox="0 0 1400 1400" aria-hidden="true"><path d="M696 580L667 61L733 61L704 580zM715 581L755 183L808 191L722 582zM734 585L881 24L951 46L740 587zM751 591L928 188L980 215L758 595zM768 601L1032 189L1084 226L773 605zM782 613L1128 225L1175 272L787 618zM795 627L1104 373L1136 417L799 632zM805 642L1306 350L1339 415L809 649zM813 660L1223 500L1241 555L815 666zM818 678L1297 573L1307 636L819 685zM820 696L1339 667L1339 733L820 704zM819 715L1217 755L1209 808L818 722zM815 734L1376 881L1354 951L813 740zM809 751L1212 928L1185 980L805 758zM799 768L1211 1032L1174 1084L795 773zM787 782L1175 1128L1128 1175L782 787zM773 795L1027 1104L983 1136L768 799zM758 805L1050 1306L985 1339L751 809zM740 813L900 1223L845 1241L734 815zM722 818L827 1297L764 1307L715 819zM704 820L733 1339L667 1339L696 820zM685 819L645 1217L592 1209L678 818zM666 815L519 1376L449 1354L660 813zM649 809L472 1212L420 1185L642 805zM632 799L368 1211L316 1174L627 795zM618 787L272 1175L225 1128L613 782zM605 773L296 1027L264 983L601 768zM595 758L94 1050L61 985L591 751zM587 740L177 900L159 845L585 734zM582 722L103 827L93 764L581 715zM580 704L61 733L61 667L580 696zM581 685L183 645L191 592L582 678zM585 666L24 519L46 449L587 660zM591 649L188 472L215 420L595 642zM601 632L189 368L226 316L605 627zM613 618L225 272L272 225L618 613zM627 605L373 296L417 264L632 601zM642 595L350 94L415 61L649 591zM660 587L500 177L555 159L666 585zM678 582L573 103L636 93L685 581z"/></svg><svg viewBox="0 0 200 200" aria-hidden="true"><polygon points="88.5,14.8 91.1,1.4 108.9,1.4 111.5,14.8 126.6,18.2 134.8,7.3 150.8,15.0 147.4,28.2 159.4,37.8 171.6,31.6 182.6,45.5 173.8,55.9 180.5,69.8 194.2,69.4 198.1,86.7 185.7,92.3 185.7,107.7 198.1,113.3 194.2,130.6 180.5,130.2 173.8,144.1 182.6,154.5 171.6,168.4 159.4,162.2 147.4,171.8 150.8,185.0 134.8,192.7 126.6,181.8 111.5,185.2 108.9,198.6 91.1,198.6 88.5,185.2 73.4,181.8 65.2,192.7 49.2,185.0 52.6,171.8 40.6,162.2 28.4,168.4 17.4,154.5 26.2,144.1 19.5,130.2 5.8,130.6 1.9,113.3 14.3,107.7 14.3,92.3 1.9,86.7 5.8,69.4 19.5,69.8 26.2,55.9 17.4,45.5 28.4,31.6 40.6,37.8 52.6,28.2 49.2,15.0 65.2,7.3 73.4,18.2"/><circle cx="100" cy="100" r="78"/></svg><img id="logo" alt="โลโก้ BME"></div>
+  <p class="event" id="event"></p>
+  <h1><span>ลงทะเบียนเข้างาน</span> <span>และถ่ายรูปที่ระลึก</span></h1>
+  <div class="duo" id="duo" aria-hidden="true"></div>
+  <p class="lead"><span>กรอกข้อมูล รับรหัส</span> <span>แล้วไปถ่ายรูปที่บูธ</span> <span>รับรูปกลับบ้านได้ทุกคน</span></p>
+</header>
+<main>
+<form id="form" class="sheet" novalidate>
+  <h2>ข้อมูลของคุณ</h2>
+  <div class="two"><label><span class="lab">ชื่อ</span><input type="text" id="first" maxlength="60" autocomplete="given-name"></label><label><span class="lab">นามสกุล</span><input type="text" id="last" maxlength="60" autocomplete="family-name"></label></div>
+  <div class="two"><label><span class="lab">ชื่อเล่น</span><input type="text" id="nick" maxlength="40" autocomplete="nickname"></label><label><span class="lab">BME รุ่น</span><select id="gen"></select></label></div>
+  <fieldset><legend class="lab">กิจกรรมชิงรางวัล ร่วมในประเภท</legend><div class="seg big"><label><input type="radio" name="g" value="m">ชาย</label><label><input type="radio" name="g" value="f">หญิง</label></div></fieldset>
+  <h3 class="part">สายรหัสของคุณ</h3>
+  <fieldset class="who" data-who="senior"><legend class="lab">พี่รหัสคือใคร</legend><input type="text" id="senior" maxlength="80" aria-label="ชื่อพี่รหัส" placeholder="ชื่อหรือชื่อเล่น"><div class="seg"><label><input type="checkbox" value="จำไม่ได้">จำไม่ได้</label><label><input type="checkbox" value="ไม่มี">ไม่มี</label></div></fieldset>
+  <fieldset class="who" data-who="junior"><legend class="lab">น้องรหัสคือใคร</legend><input type="text" id="junior" maxlength="80" aria-label="ชื่อน้องรหัส" placeholder="ชื่อหรือชื่อเล่น"><div class="seg"><label><input type="checkbox" value="จำไม่ได้">จำไม่ได้</label><label><input type="checkbox" value="ไม่มี">ไม่มี</label></div></fieldset>
+  <fieldset><legend class="lab">จำใครในสายรหัสได้บ้าง</legend><p class="sub">แตะรุ่นที่จำได้ แล้วกรอกชื่อเล่น ข้ามได้ถ้าจำไม่ได้</p><div class="seg gens" id="gens" style="margin-top:8px"></div><div class="line" id="line"></div></fieldset>
+  <h3 class="part">รับรูปและยืนยัน</h3>
+  <label><span class="lab">LINE ID (ไม่บังคับ)</span><input type="text" id="lineId" maxlength="60" autocomplete="off" autocapitalize="off"><span class="sub">ใช้ติดต่อให้มารับรูปเท่านั้น</span></label>
+  <label class="agree"><input type="checkbox" id="agree"><span id="privacy"></span></label>
+  <p class="err" id="err" role="alert"></p>
+  <button class="go">ลงทะเบียน</button>
+</form>
+
+<section id="wait" class="done" hidden>
+  <h2 id="hello"></h2><p>รหัสของคุณ</p><strong class="code"></strong>
+  <div class="sheet left"><h3>1. เลือกแบบแถบรูประหว่างรอคิว</h3>
+    <fieldset><legend class="lab">อยากได้กี่รูปในแถบเดียว</legend><div class="seg big" id="layout"></div></fieldset>
+    <p class="sub">รูปแรกถ่ายคนเดียวและคิดคะแนน รูปที่เหลือถ่ายคนเดียวหรือชวนเพื่อนมาถ่ายด้วยก็ได้ ถ้าคิวยาว ทีมงานอาจขอลดจำนวนรูป</p>
+    <div class="slots" id="slots"></div><h3 id="bgT"></h3><div class="bgs" id="bgs"></div><p class="sub">พื้นหลังไม่มีผลต่อคะแนน</p><p class="sub" id="saved" role="status"></p></div>
+  <div class="sheet left"><h3>2. ไปที่บูธ แล้วบอกรหัสนี้</h3><p>ยืนหน้าตรงและทำหน้าปกติสักครู่ให้ระบบวัด จากนั้นยิ้มได้เลย แล้วกดปุ่มถ่ายเอง รูปแรกใช้ให้คะแนนในกิจกรรมชิงรางวัล ถ่ายได้คนละ 1 ครั้ง</p></div>
+  <div class="sheet qr" id="deskQr" hidden><p>สแกนด้วยมือถือ เพื่อดูสถานะและบันทึกรูป</p><div id="qr"></div></div>
+  <div class="acts"><button class="go" id="check">ถ่ายที่บูธแล้ว</button><a class="btn line-btn" hidden target="_blank" rel="noopener">รับแจ้งเตือนทาง LINE</a><button id="next" hidden>ลงทะเบียนคนถัดไป</button></div><p class="msg" id="msgWait" role="status"></p>
+</section>
+
+<section id="done" class="done" hidden>
+  <h2 id="state"></h2><p>รหัสรับรูปของคุณ</p><strong class="code"></strong><p id="stateMore"></p>
+  <div class="acts"><button class="go" id="save">บันทึกรูปเป็น PNG</button><a class="btn line-btn" hidden target="_blank" rel="noopener">รับแจ้งเตือนทาง LINE</a><button id="recheck">เช็กสถานะอีกครั้ง</button></div><p class="msg" id="msgDone" role="status"></p>
+  <img id="card2" class="card" alt="แถบรูปของคุณ">
+</section>
+</main></div>
+<script src="config.js"></script><script src="js/logo.js"></script><script src="js/engine.js"></script><script src="js/guest.js"></script>
+</body></html>
